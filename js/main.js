@@ -73,10 +73,9 @@ function factorial(n) {
   return result;
 }
 
-// العمليات العلمية
 function handleScientific(action) {
   try {
-    // ✅ الثوابت (هنا كان الخطأ عندك)
+    
     if (action === "pi") {
       appendValue(Math.PI);
       return;
