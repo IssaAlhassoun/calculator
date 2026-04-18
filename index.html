@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Scientific Calculator</title>
+
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+
+  <body>
+    <div class="calculator">
+      <input type="text" id="display" value="0" />
+
+      <div class="buttons" id="btnsContainer">
+        <button data-action="second">2<sup>nd</sup></button>
+        <button data-action="pi">π</button>
+        <button data-action="e">e</button>
+        <button id="clear">C</button>
+        <button id="back">⌫</button>
+
+        <button data-action="pow2">x²</button>
+        <button data-action="inv">1/x</button>
+        <button data-action="abs">|x|</button>
+        <button data-action="exp">exp</button>
+        <button data-val="%">mod</button>
+
+        <button data-action="sqrt">√</button>
+        <button data-val="(">(</button>
+        <button data-val=")">)</button>
+        <button data-action="fact">n!</button>
+        <button data-val="/">÷</button>
+
+        <button data-val="**">x<sup>y</sup></button>
+        <button class="num" data-val="7">7</button>
+        <button class="num" data-val="8">8</button>
+        <button class="num" data-val="9">9</button>
+        <button data-val="*">×</button>
+
+        <button data-action="pow10">10ˣ</button>
+        <button class="num" data-val="4">4</button>
+        <button class="num" data-val="5">5</button>
+        <button class="num" data-val="6">6</button>
+        <button data-val="-">−</button>
+
+        <button data-action="log">log</button>
+        <button class="num" data-val="1">1</button>
+        <button class="num" data-val="2">2</button>
+        <button class="num" data-val="3">3</button>
+        <button data-val="+">+</button>
+
+        <button data-action="ln">ln</button>
+        <button data-action="neg">±</button>
+        <button class="num" data-val="0">0</button>
+        <button data-val=".">.</button>
+        <button id="equal" class="equal">=</button>
+      </div>
+    </div>
+
+    <script src="./js/main.js"></script>
+  </body>
+</html>
